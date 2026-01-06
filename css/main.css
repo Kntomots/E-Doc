@@ -1,0 +1,127 @@
+:root {
+  --primary-color: #00719c;
+  --primary-color-hover: #028dc4;
+  --color-light: #bae3f3;
+  --color-dark: #001f2b;
+}
+
+.primary-color {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+.search-dark {
+  color: #000000;
+}
+
+.search-dark:hover {
+  color: rgb(128, 128, 128);
+}
+
+body {
+  background-color: var(--color-light);
+}
+.btn-primary {
+  background-color: var(--primary-color) !important;
+}
+.btn-primary:hover {
+  background-color: var(--primary-color-hover) !important;
+}
+
+.btn-search {
+  color: white;
+}
+
+.menu-half {
+  display: inline-block !important;
+}
+
+.btn-search:hover {
+  color: var(--color-light);
+}
+
+.form-rounded {
+  border-radius: 1em;
+}
+
+.center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.navbar-custom {
+  background-color: var(--primary-color);
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-item .nav-link {
+  color: white;
+}
+
+.navbar-custom .nav-item .nav-link:hover,
+.navbar-custom .navbar-brand:hover {
+  color: var(--color-light);
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: grey;
+  color: white;
+  text-align: center;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255 , 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.custom-toggler.navbar-toggler {
+  border-color: white;
+}
+
+.custom-toggler.navbar-toggler:hover {
+  border-color: var(--color-light);
+}
+
+.footer {
+  background-color: var(--primary-color);
+}
+.textareaContact {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.side-menu-bg {
+  box-shadow: 10px 15px 40px #000000;
+  background-color: rgba(255, 255, 255, 0.699);
+  border-radius: 0 1em 1em 0;
+}
+
+.custom-card {
+  box-shadow: 5px 5px 20px #000000;
+  background-color: rgba(255, 255, 255, 0.699);
+  border-radius: 1em;
+}
+
+.app-btn {
+  width: 100%;
+}
+
+.patient-card{
+  box-shadow: 5px 5px 20px #000000;
+  background-color: rgba(255, 255, 255, 0.699);
+  border-radius: 1em;
+}
+
+.patient-btn{
+  box-shadow: 5px 5px 10px #000000;
+  border-radius: 1em;
+  width:80%;
+}
+.hidden { display: none; }
