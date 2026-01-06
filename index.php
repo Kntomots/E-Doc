@@ -6,7 +6,7 @@ if(!empty($_COOKIE['userLogin'])){
         header('Location: docAppointments.php');
         die();
     }else if( $_COOKIE['userLogin'] == "Loggedin"){
-        header('Location: docAppointments.php');
+        header('Location: personalAppointments.php');
         die();
     } 
 }
